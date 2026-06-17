@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background-color: #0066cc;
+  color: white;
+  padding: 16px 24px;
+}
+
+.header h2 {
+  font-size: 22px;
+}
+
+/* Main */
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+/* Home Page */
+.home-page h1 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Car Card */
+.car-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.car-card:hover {
+  border-color: #0066cc;
+}
+
+.car-image {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.car-brand-label {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.car-info {
+  padding: 12px;
+}
+
+.car-info h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.car-meta {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.car-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0066cc;
+}
+
+/* Detail Page */
+.back-btn {
+  background: none;
+  border: none;
+  color: #0066cc;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  padding: 0;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.detail-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+
+.detail-image {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail-brand-label {
+  color: white;
+  font-size: 42px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
+
+.detail-info {
+  padding: 24px;
+}
+
+.detail-info h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.detail-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #0066cc;
+  margin-bottom: 20px;
+}
+
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.detail-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.detail-table td:first-child {
+  color: #777;
+  width: 180px;
+}
+
+.detail-description {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* Not Found */
+.not-found {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.not-found button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
